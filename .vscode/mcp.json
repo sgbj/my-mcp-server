@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "MyMcpServer": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": ["run", "--project", "MyMcpServer"],
+      "env": {
+        "CONNECTION_STRING": "Data Source=MyMcpServer.db"
+      }
+    }
+  }
+}

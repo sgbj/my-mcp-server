@@ -1,0 +1,31 @@
+# .gitignore for .NET projects
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Visual Studio Code
+.vscode/*
+!.vscode/mcp.json
+
+# Visual Studio
+.vs/
+
+# Database files
+*.db
+
+# Logs
+*.log
+
+# Others
+*.swp
+*.tmp
